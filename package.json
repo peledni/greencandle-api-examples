@@ -1,0 +1,23 @@
+{
+  "name": "greencandle-api-examples",
+  "version": "1.0.0",
+  "description": "Examples and a small CLI for 10 APIs on RapidAPI: ATS jobs, store intel, DNS and email security, SEC EDGAR, SaaS pricing, RDAP, web extraction, SEO, HTTP tracing, brand data.",
+  "type": "module",
+  "bin": {
+    "gc-api": "cli/gc-api.js"
+  },
+  "files": [
+    "cli/gc-api.js",
+    "cli/lib.js",
+    "cli/endpoints.json"
+  ],
+  "scripts": {
+    "test": "node --test test/cli.test.js test/examples.test.js",
+    "test:py": "python -m unittest discover -s test"
+  },
+  "engines": {
+    "node": ">=18.19"
+  },
+  "license": "MIT",
+  "author": "Nir Peled"
+}

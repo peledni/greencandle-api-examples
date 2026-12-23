@@ -1,0 +1,1436 @@
+{
+  "apis": {
+    "ats-jobs": {
+      "name": "ATS Jobs & Hiring Signals",
+      "host": "ats-jobs-hiring-signals.p.rapidapi.com"
+    },
+    "store-intel": {
+      "name": "Shopify & WooCommerce Store Intelligence",
+      "host": "shopify-woocommerce-store-intelligence.p.rapidapi.com"
+    },
+    "domain-intel": {
+      "name": "Domain, DNS & Email Security",
+      "host": "domain-dns-email-security-api.p.rapidapi.com"
+    },
+    "sec-edgar": {
+      "name": "SEC EDGAR Filings, Insider Trades & Form D Funding",
+      "host": "sec-edgar-filings-insider-trades-form-d-funding-api.p.rapidapi.com"
+    },
+    "pricing-intel": {
+      "name": "SaaS Pricing & Tech Stack",
+      "host": "saas-pricing-tech-stack-api.p.rapidapi.com"
+    },
+    "rdap-whois": {
+      "name": "WHOIS, RDAP & Domain Lifecycle",
+      "host": "whois-rdap-domain-lifecycle-api.p.rapidapi.com"
+    },
+    "web-extract": {
+      "name": "Web Article, Markdown & Metadata Extractor",
+      "host": "web-article-markdown-metadata-extractor-api.p.rapidapi.com"
+    },
+    "seo-audit": {
+      "name": "SEO, Sitemap & Robots.txt Auditor",
+      "host": "seo-sitemap-robots-txt-auditor-api.p.rapidapi.com"
+    },
+    "http-trace": {
+      "name": "HTTP Redirect Chain & Header Tracer",
+      "host": "http-redirect-chain-header-tracer-api.p.rapidapi.com"
+    },
+    "brand-extract": {
+      "name": "Company Brand, Logo & Social Links Extractor",
+      "host": "company-brand-logo-social-links-extractor-api.p.rapidapi.com"
+    },
+    "preview": {
+      "name": "Public Form D preview",
+      "host": "income-api.nir-greencandle.workers.dev",
+      "keyless": true
+    }
+  },
+  "commands": {
+    "jobs": {
+      "api": "ats-jobs",
+      "method": "GET",
+      "path": "/v1/ats/jobs",
+      "description": "Open jobs on a company ATS board",
+      "arg": {
+        "name": "board",
+        "param": "board",
+        "orFlags": [
+          "ats",
+          "slug"
+        ]
+      },
+      "params": {
+        "ats": {
+          "type": "string",
+          "description": "ATS provider, use together with --slug",
+          "enum": [
+            "greenhouse",
+            "lever",
+            "ashby",
+            "smartrecruiters"
+          ]
+        },
+        "slug": {
+          "type": "string",
+          "description": "Company board identifier on the ATS"
+        },
+        "keywords": {
+          "type": "string",
+          "description": "Comma-separated keywords (whole word, trailing * for prefix)"
+        },
+        "workplaceType": {
+          "type": "string",
+          "description": "Comma-separated: remote, hybrid, onsite, unknown"
+        },
+        "department": {
+          "type": "string",
+          "description": "Comma-separated departments"
+        },
+        "location": {
+          "type": "string",
+          "description": "Comma-separated locations"
+        },
+        "limit": {
+          "type": "integer",
+          "description": "Jobs per page (free plan max 25)",
+          "min": 1,
+          "max": 100
+        },
+        "offset": {
+          "type": "integer",
+          "description": "Skip this many jobs",
+          "min": 0
+        },
+        "includeDescription": {
+          "type": "boolean",
+          "description": "Include full description text (PRO and up)"
+        }
+      },
+      "example": "jobs greenhouse:stripe --keywords engineer",
+      "summary": {
+        "fields": [
+          [
+            "Open roles",
+            "totalOpenRoles"
+          ],
+          [
+            "Matching",
+            "totalMatching"
+          ],
+          [
+            "Next offset",
+            "nextOffset"
+          ]
+        ],
+        "lists": [
+          {
+            "title": "Jobs",
+            "path": "jobs",
+            "columns": [
+              "title",
+              "department",
+              "location",
+              "workplaceType",
+              "jobUrl"
+            ]
+          }
+        ]
+      }
+    },
+    "signals": {
+      "api": "ats-jobs",
+      "method": "GET",
+      "path": "/v1/ats/signals",
+      "description": "Hiring signals for a company ATS board",
+      "arg": {
+        "name": "board",
+        "param": "board",
+        "orFlags": [
+          "ats",
+          "slug"
+        ]
+      },
+      "params": {
+        "ats": {
+          "type": "string",
+          "description": "ATS provider, use together with --slug",
+          "enum": [
+            "greenhouse",
+            "lever",
+            "ashby",
+            "smartrecruiters"
+          ]
+        },
+        "slug": {
+          "type": "string",
+          "description": "Company board identifier on the ATS"
+        }
+      },
+      "example": "signals greenhouse:stripe",
+      "summary": {
+        "fields": [
+          [
+            "Signals",
+            "signals"
+          ]
+        ],
+        "lists": []
+      }
+    },
+    "store": {
+      "api": "store-intel",
+      "method": "GET",
+      "path": "/v1/store/profile",
+      "description": "Profile a Shopify or WooCommerce store",
+      "arg": {
+        "name": "url",
+        "param": "url",
+        "required": true
+      },
+      "params": {
+        "includeProducts": {
+          "type": "boolean",
+          "description": "Include up to 50 sample products"
+        },
+        "includeContacts": {
+          "type": "boolean",
+          "description": "Include public business contacts (PRO and up)"
+        }
+      },
+      "example": "store https://www.allbirds.com",
+      "summary": {
+        "fields": [
+          [
+            "Store",
+            "store.storeName"
+          ],
+          [
+            "Domain",
+            "store.domain"
+          ],
+          [
+            "Platform",
+            "store.platform"
+          ],
+          [
+            "Theme",
+            "store.themeName"
+          ],
+          [
+            "Currency",
+            "store.currency"
+          ],
+          [
+            "Products",
+            "store.catalogProductCount"
+          ],
+          [
+            "Collections",
+            "store.collectionsCount"
+          ],
+          [
+            "Price min",
+            "store.priceMin"
+          ],
+          [
+            "Price median",
+            "store.priceMedian"
+          ],
+          [
+            "Price max",
+            "store.priceMax"
+          ],
+          [
+            "Tech",
+            "store.techStack"
+          ],
+          [
+            "Emails",
+            "store.emails"
+          ],
+          [
+            "Phones",
+            "store.phones"
+          ]
+        ],
+        "lists": []
+      }
+    },
+    "store-tech": {
+      "api": "store-intel",
+      "method": "GET",
+      "path": "/v1/store/tech",
+      "description": "Platform, apps and pixels only (PRO and up)",
+      "arg": {
+        "name": "url",
+        "param": "url",
+        "required": true
+      },
+      "params": {},
+      "example": "store-tech https://colourpop.com",
+      "summary": {
+        "fields": [
+          [
+            "Tech",
+            "tech"
+          ]
+        ],
+        "lists": []
+      }
+    },
+    "domain": {
+      "api": "domain-intel",
+      "method": "GET",
+      "path": "/v1/domain-intel/analyze",
+      "description": "DNS, email security and web posture for a domain",
+      "arg": {
+        "name": "domain",
+        "param": "domain",
+        "required": true
+      },
+      "params": {
+        "refresh": {
+          "type": "boolean",
+          "description": "Bypass the response cache"
+        }
+      },
+      "example": "domain stripe.com",
+      "summary": {
+        "fields": [
+          [
+            "Domain",
+            "profile.domain"
+          ],
+          [
+            "Email score",
+            "profile.emailSecurityScore"
+          ],
+          [
+            "Email grade",
+            "profile.email.grade"
+          ],
+          [
+            "Mail provider",
+            "profile.dns.mailProvider"
+          ],
+          [
+            "DNS provider",
+            "profile.dns.dnsProvider"
+          ],
+          [
+            "DNSSEC",
+            "profile.dns.dnssec"
+          ],
+          [
+            "SPF",
+            "profile.email.spf.record"
+          ],
+          [
+            "DMARC policy",
+            "profile.email.dmarc.policy"
+          ],
+          [
+            "DKIM selectors",
+            "profile.email.dkim.selectorsFound"
+          ],
+          [
+            "HTTPS",
+            "profile.web.httpsReachable"
+          ],
+          [
+            "Header score",
+            "profile.web.securityHeadersScore"
+          ],
+          [
+            "CDN",
+            "profile.web.cdn"
+          ]
+        ],
+        "lists": [
+          {
+            "title": "Issues",
+            "path": "profile.issues",
+            "columns": [
+              "severity",
+              "area",
+              "message"
+            ]
+          }
+        ]
+      }
+    },
+    "domain-batch": {
+      "api": "domain-intel",
+      "method": "POST",
+      "path": "/v1/domain-intel/batch",
+      "description": "Same as domain, for up to 20 domains",
+      "arg": {
+        "name": "domain",
+        "param": "domains",
+        "required": true,
+        "variadic": true,
+        "max": 20
+      },
+      "params": {},
+      "example": "domain-batch stripe.com github.com",
+      "summary": {
+        "fields": [
+          [
+            "Count",
+            "count"
+          ],
+          [
+            "Invalid",
+            "invalid"
+          ]
+        ],
+        "lists": [
+          {
+            "title": "Results",
+            "path": "results",
+            "columns": [
+              "domain",
+              "profile.emailSecurityScore",
+              "profile.email.grade",
+              "profile.dns.mailProvider",
+              "profile.email.dmarc.policy"
+            ]
+          }
+        ]
+      }
+    },
+    "sec": {
+      "api": "sec-edgar",
+      "method": "GET",
+      "path": "/v1/sec/company",
+      "description": "Company profile and latest filings",
+      "arg": {
+        "name": "ticker-or-cik",
+        "param": "ticker",
+        "digitsParam": "cik",
+        "orFlags": [
+          "q"
+        ]
+      },
+      "params": {
+        "q": {
+          "type": "string",
+          "description": "Company name, used when there is no ticker or CIK"
+        },
+        "forms": {
+          "type": "string",
+          "description": "Comma-separated form types for latest filings"
+        },
+        "limit": {
+          "type": "integer",
+          "description": "Max filings",
+          "min": 1,
+          "max": 50
+        }
+      },
+      "example": "sec AAPL",
+      "summary": {
+        "fields": [
+          [
+            "Company",
+            "company.name"
+          ],
+          [
+            "CIK",
+            "company.cik"
+          ],
+          [
+            "Tickers",
+            "company.tickers"
+          ],
+          [
+            "Exchanges",
+            "company.exchanges"
+          ],
+          [
+            "Industry",
+            "company.sicDescription"
+          ],
+          [
+            "Incorporated",
+            "company.stateOfIncorporation"
+          ],
+          [
+            "Fiscal year end",
+            "company.fiscalYearEndLabel"
+          ],
+          [
+            "EDGAR",
+            "company.edgarUrl"
+          ]
+        ],
+        "lists": [
+          {
+            "title": "Latest filings",
+            "path": "latestFilings",
+            "columns": [
+              "filingDate",
+              "form",
+              "documentUrl"
+            ]
+          }
+        ]
+      }
+    },
+    "sec-filings": {
+      "api": "sec-edgar",
+      "method": "GET",
+      "path": "/v1/sec/filings",
+      "description": "Filings by form type, 8-Ks include item codes",
+      "arg": {
+        "name": "ticker-or-cik",
+        "param": "ticker",
+        "digitsParam": "cik",
+        "orFlags": [
+          "q"
+        ]
+      },
+      "params": {
+        "q": {
+          "type": "string",
+          "description": "Company name, used when there is no ticker or CIK"
+        },
+        "form": {
+          "type": "string",
+          "description": "Comma-separated form types, e.g. 8-K or 10-K,10-Q"
+        },
+        "limit": {
+          "type": "integer",
+          "description": "Max filings",
+          "min": 1,
+          "max": 100
+        },
+        "includeAmendments": {
+          "type": "boolean",
+          "description": "Include amended filings",
+          "default": true
+        },
+        "days": {
+          "type": "integer",
+          "description": "Filings from the last N days",
+          "min": 1,
+          "max": 365
+        },
+        "from": {
+          "type": "string",
+          "description": "Filed on or after (YYYY-MM-DD)"
+        },
+        "to": {
+          "type": "string",
+          "description": "Filed on or before (YYYY-MM-DD)"
+        }
+      },
+      "example": "sec-filings AAPL --form 8-K --days 90",
+      "summary": {
+        "fields": [
+          [
+            "Company",
+            "company.name"
+          ],
+          [
+            "Count",
+            "count"
+          ]
+        ],
+        "lists": [
+          {
+            "title": "Filings",
+            "path": "filings",
+            "columns": [
+              "filingDate",
+              "form",
+              "itemDescriptions",
+              "documentUrl"
+            ]
+          }
+        ]
+      }
+    },
+    "sec-insider": {
+      "api": "sec-edgar",
+      "method": "GET",
+      "path": "/v1/sec/insider",
+      "description": "Form 4 insider filings with parsed transactions",
+      "arg": {
+        "name": "ticker-or-cik",
+        "param": "ticker",
+        "digitsParam": "cik",
+        "orFlags": [
+          "q"
+        ]
+      },
+      "params": {
+        "q": {
+          "type": "string",
+          "description": "Company name, used when there is no ticker or CIK"
+        },
+        "limit": {
+          "type": "integer",
+          "description": "Max filings",
+          "min": 1,
+          "max": 25
+        },
+        "forms": {
+          "type": "string",
+          "description": "Any of 3, 4, 5, comma-separated"
+        },
+        "details": {
+          "type": "boolean",
+          "description": "Fetch and parse each Form 4",
+          "default": true
+        },
+        "days": {
+          "type": "integer",
+          "description": "Filings from the last N days",
+          "min": 1,
+          "max": 365
+        },
+        "from": {
+          "type": "string",
+          "description": "Filed on or after (YYYY-MM-DD)"
+        },
+        "to": {
+          "type": "string",
+          "description": "Filed on or before (YYYY-MM-DD)"
+        }
+      },
+      "example": "sec-insider NVDA --days 30",
+      "summary": {
+        "fields": [
+          [
+            "Company",
+            "company.name"
+          ],
+          [
+            "Count",
+            "count"
+          ]
+        ],
+        "lists": [
+          {
+            "title": "Filings",
+            "path": "filings",
+            "columns": [
+              "filingDate",
+              "form",
+              "reportingOwners.0.name",
+              "reportingOwners.0.officerTitle"
+            ],
+            "nested": {
+              "path": "transactions",
+              "columns": [
+                "transactionDate",
+                "transactionDescription",
+                "shares",
+                "pricePerShare",
+                "value"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "form-d": {
+      "api": "sec-edgar",
+      "method": "GET",
+      "path": "/v1/sec/form-d",
+      "description": "Recent Form D private placements",
+      "arg": {
+        "name": "search",
+        "param": "q"
+      },
+      "params": {
+        "days": {
+          "type": "integer",
+          "description": "Filings from the last N days",
+          "min": 1,
+          "max": 365
+        },
+        "from": {
+          "type": "string",
+          "description": "Filed on or after (YYYY-MM-DD)"
+        },
+        "to": {
+          "type": "string",
+          "description": "Filed on or before (YYYY-MM-DD)"
+        },
+        "limit": {
+          "type": "integer",
+          "description": "Max filings",
+          "min": 1,
+          "max": 50
+        },
+        "state": {
+          "type": "string",
+          "description": "Comma-separated two-letter states"
+        },
+        "excludeFunds": {
+          "type": "boolean",
+          "description": "Skip pooled investment funds"
+        },
+        "details": {
+          "type": "boolean",
+          "description": "Parse amounts, investors and people",
+          "default": true
+        },
+        "includeAmendments": {
+          "type": "boolean",
+          "description": "Include D/A filings"
+        }
+      },
+      "example": "form-d software --state CA,NY --exclude-funds",
+      "summary": {
+        "fields": [
+          [
+            "Total matches",
+            "totalMatches"
+          ],
+          [
+            "Count",
+            "count"
+          ]
+        ],
+        "lists": [
+          {
+            "title": "Filings",
+            "path": "filings",
+            "columns": [
+              "filingDate",
+              "issuerName",
+              "industryGroup",
+              "totalAmountSold",
+              "totalOfferingAmount",
+              "businessLocation"
+            ]
+          }
+        ]
+      }
+    },
+    "pricing": {
+      "api": "pricing-intel",
+      "method": "GET",
+      "path": "/v1/pricing-intel/extract",
+      "description": "Pricing tiers and tech stack for a SaaS site",
+      "arg": {
+        "name": "url",
+        "param": "url",
+        "required": true
+      },
+      "params": {
+        "refresh": {
+          "type": "boolean",
+          "description": "Bypass the response cache"
+        }
+      },
+      "example": "pricing https://linear.app/pricing",
+      "summary": {
+        "fields": [
+          [
+            "Domain",
+            "site.domain"
+          ],
+          [
+            "Status",
+            "site.status"
+          ],
+          [
+            "Pricing page",
+            "site.pricingPageUrl"
+          ],
+          [
+            "Currency",
+            "site.currency"
+          ],
+          [
+            "Free tier",
+            "site.hasFreeTier"
+          ],
+          [
+            "Free trial",
+            "site.hasFreeTrial"
+          ],
+          [
+            "Annual discount %",
+            "site.annualDiscountPercent"
+          ],
+          [
+            "Confidence",
+            "site.extractionConfidence"
+          ],
+          [
+            "Tech",
+            "site.techStackFlat"
+          ]
+        ],
+        "lists": [
+          {
+            "title": "Tiers",
+            "path": "site.tiers",
+            "columns": [
+              "name",
+              "priceText",
+              "monthlyPrice",
+              "annualPricePerMonth",
+              "billingUnit"
+            ]
+          }
+        ]
+      }
+    },
+    "stack": {
+      "api": "pricing-intel",
+      "method": "GET",
+      "path": "/v1/pricing-intel/stack",
+      "description": "Tech stack only",
+      "arg": {
+        "name": "url",
+        "param": "url",
+        "required": true
+      },
+      "params": {},
+      "example": "stack linear.app",
+      "summary": {
+        "fields": [
+          [
+            "Domain",
+            "stack.domain"
+          ],
+          [
+            "Status",
+            "stack.status"
+          ],
+          [
+            "Tech",
+            "stack.techStack"
+          ]
+        ],
+        "lists": []
+      }
+    },
+    "rdap": {
+      "api": "rdap-whois",
+      "method": "GET",
+      "path": "/v1/rdap/domain",
+      "description": "Registration and lifecycle data for a domain",
+      "arg": {
+        "name": "domain",
+        "param": "domain",
+        "required": true
+      },
+      "params": {
+        "refresh": {
+          "type": "boolean",
+          "description": "Bypass the response cache"
+        }
+      },
+      "example": "rdap stripe.com",
+      "summary": {
+        "fields": [
+          [
+            "Domain",
+            "domain"
+          ],
+          [
+            "Registrar",
+            "registrar.name"
+          ],
+          [
+            "Created",
+            "dates.created"
+          ],
+          [
+            "Expires",
+            "dates.expires"
+          ],
+          [
+            "Updated",
+            "dates.updated"
+          ],
+          [
+            "Age (days)",
+            "domainAgeDays"
+          ],
+          [
+            "Days to expiry",
+            "daysUntilExpiry"
+          ],
+          [
+            "Status",
+            "status"
+          ],
+          [
+            "Nameservers",
+            "nameservers.dns"
+          ],
+          [
+            "DNSSEC signed",
+            "dnssec.signed"
+          ]
+        ],
+        "lists": []
+      }
+    },
+    "rdap-batch": {
+      "api": "rdap-whois",
+      "method": "POST",
+      "path": "/v1/rdap/batch",
+      "description": "Same as rdap, for up to 15 domains",
+      "arg": {
+        "name": "domain",
+        "param": "domains",
+        "required": true,
+        "variadic": true,
+        "max": 15
+      },
+      "params": {
+        "refresh": {
+          "type": "boolean",
+          "description": "Bypass the response cache"
+        }
+      },
+      "example": "rdap-batch stripe.com github.com",
+      "summary": {
+        "fields": [
+          [
+            "Count",
+            "count"
+          ],
+          [
+            "OK",
+            "okCount"
+          ],
+          [
+            "Errors",
+            "errorCount"
+          ]
+        ],
+        "lists": [
+          {
+            "title": "Results",
+            "path": "results",
+            "columns": [
+              "input",
+              "data.registrar.name",
+              "data.dates.expires",
+              "data.daysUntilExpiry",
+              "error.message"
+            ]
+          }
+        ]
+      }
+    },
+    "markdown": {
+      "api": "web-extract",
+      "method": "GET",
+      "path": "/v1/extract/markdown",
+      "description": "Main content of a page as Markdown",
+      "arg": {
+        "name": "url",
+        "param": "url",
+        "required": true
+      },
+      "params": {
+        "refresh": {
+          "type": "boolean",
+          "description": "Bypass the response cache"
+        }
+      },
+      "example": "markdown https://blog.cloudflare.com/",
+      "summary": {
+        "fields": [
+          [
+            "Title",
+            "title"
+          ],
+          [
+            "Author",
+            "author"
+          ],
+          [
+            "Published",
+            "publishedDate"
+          ],
+          [
+            "Words",
+            "wordCount"
+          ],
+          [
+            "Reading time (min)",
+            "readingTimeMinutes"
+          ],
+          [
+            "URL",
+            "finalUrl"
+          ]
+        ],
+        "lists": [],
+        "text": "markdown"
+      }
+    },
+    "metadata": {
+      "api": "web-extract",
+      "method": "GET",
+      "path": "/v1/extract/metadata",
+      "description": "Title, Open Graph, Twitter Card, JSON-LD and links",
+      "arg": {
+        "name": "url",
+        "param": "url",
+        "required": true
+      },
+      "params": {
+        "refresh": {
+          "type": "boolean",
+          "description": "Bypass the response cache"
+        }
+      },
+      "example": "metadata https://stripe.com",
+      "summary": {
+        "fields": [
+          [
+            "Title",
+            "title"
+          ],
+          [
+            "Description",
+            "description"
+          ],
+          [
+            "Canonical",
+            "canonicalUrl"
+          ],
+          [
+            "Favicon",
+            "favicon"
+          ],
+          [
+            "Language",
+            "language"
+          ],
+          [
+            "Open Graph",
+            "openGraph"
+          ],
+          [
+            "Twitter Card",
+            "twitterCard"
+          ],
+          [
+            "JSON-LD types",
+            "jsonLdTypes"
+          ],
+          [
+            "Links",
+            "linkCounts"
+          ]
+        ],
+        "lists": []
+      }
+    },
+    "seo": {
+      "api": "seo-audit",
+      "method": "GET",
+      "path": "/v1/seo/audit",
+      "description": "On-page SEO audit with a 0-100 score",
+      "arg": {
+        "name": "url",
+        "param": "url",
+        "required": true
+      },
+      "params": {
+        "refresh": {
+          "type": "boolean",
+          "description": "Bypass the response cache"
+        }
+      },
+      "example": "seo https://example.com",
+      "summary": {
+        "fields": [
+          [
+            "URL",
+            "finalUrl"
+          ],
+          [
+            "Score",
+            "score"
+          ],
+          [
+            "Grade",
+            "grade"
+          ],
+          [
+            "Status",
+            "status"
+          ],
+          [
+            "Title",
+            "title.text"
+          ],
+          [
+            "Title length",
+            "title.length"
+          ],
+          [
+            "Description length",
+            "metaDescription.length"
+          ],
+          [
+            "H1 count",
+            "headings.h1Count"
+          ],
+          [
+            "Canonical",
+            "canonical.url"
+          ],
+          [
+            "Noindex",
+            "robots.noindex"
+          ],
+          [
+            "Alt coverage %",
+            "images.altCoveragePercent"
+          ],
+          [
+            "JSON-LD types",
+            "structuredData.types"
+          ],
+          [
+            "Words",
+            "wordCount"
+          ]
+        ],
+        "lists": [
+          {
+            "title": "Issues",
+            "path": "issues",
+            "columns": [
+              "severity",
+              "message"
+            ]
+          }
+        ]
+      }
+    },
+    "sitemap": {
+      "api": "seo-audit",
+      "method": "GET",
+      "path": "/v1/seo/sitemap",
+      "description": "robots.txt rules and XML sitemap inspection",
+      "arg": {
+        "name": "domain",
+        "param": "domain",
+        "required": true
+      },
+      "params": {
+        "refresh": {
+          "type": "boolean",
+          "description": "Bypass the response cache"
+        }
+      },
+      "example": "sitemap stripe.com",
+      "summary": {
+        "fields": [
+          [
+            "Domain",
+            "domain"
+          ],
+          [
+            "robots.txt found",
+            "robots.found"
+          ],
+          [
+            "Blocks everyone",
+            "robots.disallowAllForAllAgents"
+          ],
+          [
+            "Sitemap found",
+            "sitemapFound"
+          ],
+          [
+            "Sitemap",
+            "sitemap.url"
+          ],
+          [
+            "Type",
+            "sitemap.type"
+          ],
+          [
+            "URLs",
+            "sitemap.urlCount"
+          ],
+          [
+            "Partial count",
+            "sitemap.urlCountIsPartial"
+          ],
+          [
+            "Newest lastmod",
+            "sitemap.lastmod.newest"
+          ],
+          [
+            "Freshness (days)",
+            "sitemap.freshnessDays"
+          ],
+          [
+            "Notes",
+            "notes"
+          ]
+        ],
+        "lists": []
+      }
+    },
+    "trace": {
+      "api": "http-trace",
+      "method": "GET",
+      "path": "/v1/http/trace",
+      "description": "Follow and record every redirect hop",
+      "arg": {
+        "name": "url",
+        "param": "url",
+        "required": true
+      },
+      "params": {
+        "method": {
+          "type": "string",
+          "description": "Request method",
+          "enum": [
+            "GET",
+            "HEAD"
+          ]
+        },
+        "refresh": {
+          "type": "boolean",
+          "description": "Bypass the response cache"
+        }
+      },
+      "example": "trace http://stripe.com",
+      "summary": {
+        "fields": [
+          [
+            "Start",
+            "startUrl"
+          ],
+          [
+            "Final",
+            "finalUrl"
+          ],
+          [
+            "Final status",
+            "finalStatus"
+          ],
+          [
+            "Redirects",
+            "redirectCount"
+          ],
+          [
+            "Total ms",
+            "totalLatencyMs"
+          ],
+          [
+            "HTTPS upgrade",
+            "httpsUpgrade"
+          ],
+          [
+            "Loop",
+            "loopDetected"
+          ],
+          [
+            "Stopped because",
+            "stopReason"
+          ]
+        ],
+        "lists": [
+          {
+            "title": "Hops",
+            "path": "hops",
+            "columns": [
+              "step",
+              "status",
+              "latencyMs",
+              "url"
+            ]
+          }
+        ]
+      }
+    },
+    "headers": {
+      "api": "http-trace",
+      "method": "GET",
+      "path": "/v1/http/headers",
+      "description": "Response headers, security score, caching and CDN",
+      "arg": {
+        "name": "url",
+        "param": "url",
+        "required": true
+      },
+      "params": {
+        "refresh": {
+          "type": "boolean",
+          "description": "Bypass the response cache"
+        }
+      },
+      "example": "headers https://stripe.com",
+      "summary": {
+        "fields": [
+          [
+            "URL",
+            "finalUrl"
+          ],
+          [
+            "Status",
+            "status"
+          ],
+          [
+            "Security score",
+            "securityHeaderScore"
+          ],
+          [
+            "Grade",
+            "security.grade"
+          ],
+          [
+            "Cache-Control",
+            "caching.cacheControl"
+          ],
+          [
+            "CDN",
+            "cdn.providers"
+          ],
+          [
+            "Cache status",
+            "cdn.cacheStatus"
+          ]
+        ],
+        "lists": [
+          {
+            "title": "Security headers",
+            "path": "security.checks",
+            "columns": [
+              "header",
+              "ok",
+              "recommendation"
+            ]
+          }
+        ]
+      }
+    },
+    "brand": {
+      "api": "brand-extract",
+      "method": "GET",
+      "path": "/v1/brand/extract",
+      "description": "Company name, logo, colors, socials and key pages",
+      "arg": {
+        "name": "domain",
+        "param": "domain",
+        "required": true
+      },
+      "params": {
+        "refresh": {
+          "type": "boolean",
+          "description": "Bypass the response cache"
+        }
+      },
+      "example": "brand stripe.com",
+      "summary": {
+        "fields": [
+          [
+            "Name",
+            "name"
+          ],
+          [
+            "Tagline",
+            "tagline"
+          ],
+          [
+            "Description",
+            "description"
+          ],
+          [
+            "Logo",
+            "logo.url"
+          ],
+          [
+            "Icon",
+            "icon.url"
+          ],
+          [
+            "Theme color",
+            "colors.themeColor"
+          ],
+          [
+            "Palette",
+            "colors.palette"
+          ],
+          [
+            "X",
+            "social.x.0.url"
+          ],
+          [
+            "LinkedIn",
+            "social.linkedin.0.url"
+          ],
+          [
+            "GitHub",
+            "social.github.0.url"
+          ],
+          [
+            "YouTube",
+            "social.youtube.0.url"
+          ],
+          [
+            "Pages",
+            "pages"
+          ]
+        ],
+        "lists": []
+      }
+    },
+    "form-d-sample": {
+      "api": "preview",
+      "method": "GET",
+      "path": "/v1/feeds/form-d/sample",
+      "description": "Free Form D preview, no key needed",
+      "arg": null,
+      "params": {},
+      "example": "form-d-sample",
+      "summary": {
+        "fields": [
+          [
+            "As of",
+            "generatedAt"
+          ],
+          [
+            "From",
+            "dateRange.from"
+          ],
+          [
+            "To",
+            "dateRange.to"
+          ],
+          [
+            "Note",
+            "note"
+          ]
+        ],
+        "lists": [
+          {
+            "title": "Filings",
+            "path": "filings",
+            "columns": [
+              "filingDate",
+              "issuerName",
+              "industryGroup",
+              "totalAmountSold",
+              "city",
+              "state"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,1436 @@
+{
+ "/v1/ats/jobs": {
+  "board": {
+   "sample": 1
+  },
+  "plan": "plan",
+  "totalOpenRoles": 1,
+  "totalMatching": 1,
+  "limit": 1,
+  "offset": 1,
+  "nextOffset": 1,
+  "jobs": [
+   {
+    "company": "company",
+    "ats": "ats",
+    "boardSlug": "boardSlug",
+    "jobId": "jobId",
+    "title": "title",
+    "department": "department",
+    "team": "team",
+    "location": "location",
+    "locations": [
+     "locations"
+    ],
+    "country": "country",
+    "workplaceType": "remote",
+    "employmentType": "employmentType",
+    "seniority": "seniority",
+    "salaryMin": 1.5,
+    "salaryMax": 1.5,
+    "salaryCurrency": "salaryCurrency",
+    "salaryPeriod": "salaryPeriod",
+    "techKeywords": [
+     "techKeywords"
+    ],
+    "functionCategory": "functionCategory",
+    "postedAt": "postedAt",
+    "updatedAt": "updatedAt",
+    "firstSeenAt": "firstSeenAt",
+    "isNew": true,
+    "jobUrl": "jobUrl",
+    "applyUrl": "applyUrl",
+    "descriptionSnippet": "descriptionSnippet",
+    "descriptionText": "descriptionText"
+   }
+  ]
+ },
+ "/v1/ats/signals": {
+  "board": {
+   "sample": 1
+  },
+  "plan": "plan",
+  "signals": {
+   "sample": 1
+  }
+ },
+ "/v1/brand/extract": {
+  "domain": "domain",
+  "finalUrl": "finalUrl",
+  "name": "name",
+  "nameSource": "nameSource",
+  "tagline": "tagline",
+  "description": "description",
+  "language": "language",
+  "logo": {
+   "url": "url",
+   "type": "favicon",
+   "sizes": "sizes",
+   "mimeType": "mimeType",
+   "purpose": "purpose"
+  },
+  "icon": {
+   "url": "url",
+   "type": "favicon",
+   "sizes": "sizes",
+   "mimeType": "mimeType",
+   "purpose": "purpose"
+  },
+  "logos": [
+   {
+    "url": "url",
+    "type": "favicon",
+    "sizes": "sizes",
+    "mimeType": "mimeType",
+    "purpose": "purpose"
+   }
+  ],
+  "colors": {
+   "themeColor": "themeColor",
+   "themeColors": [
+    {
+     "value": "value",
+     "media": "media"
+    }
+   ],
+   "manifestThemeColor": "manifestThemeColor",
+   "manifestBackgroundColor": "manifestBackgroundColor",
+   "tileColor": "tileColor",
+   "maskIconColor": "maskIconColor",
+   "palette": [
+    "palette"
+   ]
+  },
+  "manifest": {
+   "url": "url",
+   "name": "name",
+   "shortName": "shortName",
+   "themeColor": "themeColor",
+   "backgroundColor": "backgroundColor",
+   "icons": [
+    {
+     "url": "url",
+     "type": "favicon",
+     "sizes": "sizes",
+     "mimeType": "mimeType",
+     "purpose": "purpose"
+    }
+   ]
+  },
+  "social": {
+   "x": [
+    {
+     "url": "url",
+     "handle": "handle",
+     "source": "link"
+    }
+   ],
+   "linkedin": [
+    {
+     "url": "url",
+     "handle": "handle",
+     "source": "link"
+    }
+   ],
+   "github": [
+    {
+     "url": "url",
+     "handle": "handle",
+     "source": "link"
+    }
+   ],
+   "youtube": [
+    {
+     "url": "url",
+     "handle": "handle",
+     "source": "link"
+    }
+   ],
+   "instagram": [
+    {
+     "url": "url",
+     "handle": "handle",
+     "source": "link"
+    }
+   ],
+   "facebook": [
+    {
+     "url": "url",
+     "handle": "handle",
+     "source": "link"
+    }
+   ],
+   "tiktok": [
+    {
+     "url": "url",
+     "handle": "handle",
+     "source": "link"
+    }
+   ],
+   "discord": [
+    {
+     "url": "url",
+     "handle": "handle",
+     "source": "link"
+    }
+   ]
+  },
+  "socialCount": 1,
+  "pages": {
+   "contact": "contact",
+   "careers": "careers",
+   "pricing": "pricing",
+   "about": "about",
+   "blog": "blog",
+   "docs": "docs",
+   "privacy": "privacy",
+   "terms": "terms"
+  },
+  "organization": {
+   "sample": 1
+  },
+  "warnings": [
+   "warnings"
+  ],
+  "fetchedAt": "fetchedAt"
+ },
+ "/v1/domain-intel/analyze": {
+  "plan": "plan",
+  "cached": true,
+  "profile": {
+   "domain": "domain",
+   "input": "input",
+   "status": "ok",
+   "checkedAt": "checkedAt",
+   "dns": {
+    "a": [
+     "a"
+    ],
+    "aaaa": [
+     "aaaa"
+    ],
+    "cname": "cname",
+    "mx": [
+     {
+      "priority": 1,
+      "host": "host"
+     }
+    ],
+    "ns": [
+     "ns"
+    ],
+    "txt": [
+     "txt"
+    ],
+    "caa": [
+     {
+      "flags": 1,
+      "tag": "tag",
+      "value": "value"
+     }
+    ],
+    "soa": {
+     "sample": 1
+    },
+    "mailProvider": "mailProvider",
+    "dnsProvider": "dnsProvider",
+    "dnssec": true,
+    "rcode": "rcode"
+   },
+   "email": {
+    "spf": {
+     "record": "record",
+     "recordCount": 1,
+     "valid": true,
+     "allQualifier": "allQualifier",
+     "allPolicy": "allPolicy",
+     "includes": [
+      "includes"
+     ],
+     "dnsLookupCount": 1,
+     "exceedsLookupLimit": true
+    },
+    "dmarc": {
+     "record": "record",
+     "policy": "policy",
+     "subdomainPolicy": "subdomainPolicy",
+     "pct": 1,
+     "rua": [
+      "rua"
+     ],
+     "ruf": [
+      "ruf"
+     ]
+    },
+    "bimi": {
+     "sample": 1
+    },
+    "mtaSts": {
+     "sample": 1
+    },
+    "tlsRpt": {
+     "sample": 1
+    },
+    "dkim": {
+     "probed": true,
+     "selectorsChecked": [
+      "selectorsChecked"
+     ],
+     "selectorsFound": [
+      "selectorsFound"
+     ],
+     "note": "note"
+    },
+    "scoreBreakdown": [
+     {
+      "check": "check",
+      "points": 1,
+      "maxPoints": 1,
+      "detail": "detail"
+     }
+    ],
+    "grade": "A"
+   },
+   "web": {
+    "httpsReachable": true,
+    "httpsStatus": 1,
+    "finalUrl": "finalUrl",
+    "redirectChain": [
+     {
+      "sample": 1
+     }
+    ],
+    "httpRedirectsToHttps": true,
+    "securityHeaders": {
+     "sample": 1
+    },
+    "securityHeadersScore": 1,
+    "server": "server",
+    "cdn": [
+     "cdn"
+    ],
+    "robotsTxt": {
+     "sample": 1
+    },
+    "sitemapXml": {
+     "sample": 1
+    },
+    "tls": {
+     "sample": 1
+    },
+    "tlsNote": "tlsNote"
+   },
+   "emailSecurityScore": 1,
+   "issues": [
+    {
+     "severity": "high",
+     "area": "dns",
+     "code": "code",
+     "message": "message"
+    }
+   ],
+   "warnings": [
+    "warnings"
+   ]
+  }
+ },
+ "/v1/domain-intel/batch": {
+  "plan": "plan",
+  "count": 1,
+  "maxBatch": 1,
+  "invalid": [
+   "invalid"
+  ],
+  "results": [
+   {
+    "domain": "domain",
+    "cached": true,
+    "profile": {
+     "domain": "domain",
+     "input": "input",
+     "status": "ok",
+     "checkedAt": "checkedAt",
+     "dns": {
+      "a": [
+       "a"
+      ],
+      "aaaa": [
+       "aaaa"
+      ],
+      "cname": "cname",
+      "mx": [
+       {
+        "priority": 1,
+        "host": "host"
+       }
+      ],
+      "ns": [
+       "ns"
+      ],
+      "txt": [
+       "txt"
+      ],
+      "caa": [
+       {
+        "flags": 1,
+        "tag": "tag",
+        "value": "value"
+       }
+      ],
+      "soa": {
+       "sample": 1
+      },
+      "mailProvider": "mailProvider",
+      "dnsProvider": "dnsProvider",
+      "dnssec": true,
+      "rcode": "rcode"
+     },
+     "email": {
+      "spf": {
+       "record": "record",
+       "recordCount": 1,
+       "valid": true,
+       "allQualifier": "allQualifier",
+       "allPolicy": "allPolicy",
+       "includes": [
+        "includes"
+       ],
+       "dnsLookupCount": 1,
+       "exceedsLookupLimit": true
+      },
+      "dmarc": {
+       "record": "record",
+       "policy": "policy",
+       "subdomainPolicy": "subdomainPolicy",
+       "pct": 1,
+       "rua": [
+        "rua"
+       ],
+       "ruf": [
+        "ruf"
+       ]
+      },
+      "bimi": {
+       "sample": 1
+      },
+      "mtaSts": {
+       "sample": 1
+      },
+      "tlsRpt": {
+       "sample": 1
+      },
+      "dkim": {
+       "probed": true,
+       "selectorsChecked": [
+        "selectorsChecked"
+       ],
+       "selectorsFound": [
+        "selectorsFound"
+       ],
+       "note": "note"
+      },
+      "scoreBreakdown": [
+       {
+        "check": "check",
+        "points": 1,
+        "maxPoints": 1,
+        "detail": "detail"
+       }
+      ],
+      "grade": "A"
+     },
+     "web": {
+      "httpsReachable": true,
+      "httpsStatus": 1,
+      "finalUrl": "finalUrl",
+      "redirectChain": [
+       {
+        "sample": 1
+       }
+      ],
+      "httpRedirectsToHttps": true,
+      "securityHeaders": {
+       "sample": 1
+      },
+      "securityHeadersScore": 1,
+      "server": "server",
+      "cdn": [
+       "cdn"
+      ],
+      "robotsTxt": {
+       "sample": 1
+      },
+      "sitemapXml": {
+       "sample": 1
+      },
+      "tls": {
+       "sample": 1
+      },
+      "tlsNote": "tlsNote"
+     },
+     "emailSecurityScore": 1,
+     "issues": [
+      {
+       "severity": "high",
+       "area": "dns",
+       "code": "code",
+       "message": "message"
+      }
+     ],
+     "warnings": [
+      "warnings"
+     ]
+    }
+   }
+  ]
+ },
+ "/v1/extract/markdown": {
+  "url": "url",
+  "finalUrl": "finalUrl",
+  "status": 1,
+  "title": "title",
+  "author": "author",
+  "publishedDate": "publishedDate",
+  "modifiedDate": "modifiedDate",
+  "description": "description",
+  "siteName": "siteName",
+  "language": "language",
+  "contentMethod": "article",
+  "wordCount": 1,
+  "readingTimeMinutes": 1,
+  "markdown": "markdown",
+  "plainText": "plainText",
+  "truncated": true,
+  "fetchedAt": "fetchedAt"
+ },
+ "/v1/extract/metadata": {
+  "url": "url",
+  "finalUrl": "finalUrl",
+  "status": 1,
+  "title": "title",
+  "description": "description",
+  "canonicalUrl": "canonicalUrl",
+  "favicon": "favicon",
+  "language": "language",
+  "charset": "charset",
+  "openGraph": {
+   "sample": 1
+  },
+  "twitterCard": {
+   "sample": 1
+  },
+  "jsonLd": [
+   {
+    "sample": 1
+   }
+  ],
+  "jsonLdTypes": [
+   "jsonLdTypes"
+  ],
+  "jsonLdInvalidBlocks": 1,
+  "links": [
+   {
+    "url": "url",
+    "text": "text",
+    "external": true,
+    "rel": "rel"
+   }
+  ],
+  "linkCounts": {
+   "total": 1,
+   "external": 1,
+   "internal": 1
+  },
+  "truncated": true,
+  "fetchedAt": "fetchedAt"
+ },
+ "/v1/http/headers": {
+  "url": "url",
+  "finalUrl": "finalUrl",
+  "status": 1,
+  "redirects": 1,
+  "https": true,
+  "headers": {
+   "sample": 1
+  },
+  "securityHeaderScore": 1,
+  "security": {
+   "score": 1,
+   "grade": "grade",
+   "checks": [
+    {
+     "header": "header",
+     "present": true,
+     "value": "value",
+     "ok": true,
+     "points": 1,
+     "maxPoints": 1,
+     "recommendation": "recommendation"
+    }
+   ],
+   "additional": {
+    "sample": 1
+   },
+   "infoLeaks": [
+    {
+     "header": "header",
+     "value": "value"
+    }
+   ]
+  },
+  "caching": {
+   "cacheControl": "cacheControl",
+   "etag": "etag",
+   "lastModified": "lastModified",
+   "expires": "expires",
+   "age": 1,
+   "vary": "vary",
+   "directives": {
+    "public": true,
+    "private": true,
+    "noCache": true,
+    "noStore": true,
+    "mustRevalidate": true,
+    "immutable": true,
+    "maxAge": 1,
+    "sMaxAge": 1,
+    "staleWhileRevalidate": 1
+   },
+   "cacheable": true,
+   "validators": true
+  },
+  "cdn": {
+   "providers": [
+    "providers"
+   ],
+   "cacheStatus": "cacheStatus",
+   "headers": {
+    "sample": 1
+   }
+  },
+  "fetchedAt": "fetchedAt"
+ },
+ "/v1/http/trace": {
+  "startUrl": "startUrl",
+  "finalUrl": "finalUrl",
+  "finalStatus": 1,
+  "totalHops": 1,
+  "redirectCount": 1,
+  "totalLatencyMs": 1,
+  "httpsUpgrade": true,
+  "httpsDowngrade": true,
+  "loopDetected": true,
+  "truncated": true,
+  "stopReason": "final_response",
+  "error": "error",
+  "hops": [
+   {
+    "step": 1,
+    "url": "url",
+    "status": 1,
+    "statusText": "statusText",
+    "location": "location",
+    "nextUrl": "nextUrl",
+    "latencyMs": 1,
+    "server": "server",
+    "redirectType": "permanent"
+   }
+  ],
+  "method": "GET",
+  "maxHops": 1,
+  "fetchedAt": "fetchedAt"
+ },
+ "/v1/pricing-intel/extract": {
+  "plan": "plan",
+  "cached": true,
+  "site": {
+   "input": "input",
+   "domain": "domain",
+   "status": "ok",
+   "pricingPageUrl": "pricingPageUrl",
+   "discoveryMethod": "discoveryMethod",
+   "pageTitle": "pageTitle",
+   "currency": "currency",
+   "tiers": [
+    {
+     "name": "name",
+     "price": 1.5,
+     "priceText": "priceText",
+     "monthlyPrice": 1.5,
+     "annualPricePerMonth": 1.5,
+     "annualPricePerYear": 1.5,
+     "currency": "currency",
+     "billingPeriod": "billingPeriod",
+     "billingUnit": "per_user",
+     "isFree": true,
+     "priceOnRequest": true,
+     "isEnterprise": true,
+     "hasFreeTrial": true,
+     "trialDays": 1,
+     "features": [
+      "features"
+     ],
+     "source": "source"
+    }
+   ],
+   "tierCount": 1,
+   "hasFreeTier": true,
+   "hasFreeTrial": true,
+   "trialDays": 1,
+   "hasEnterprisePlan": true,
+   "annualDiscountPercent": 1.5,
+   "pricingSource": "pricingSource",
+   "extractionConfidence": 1.5,
+   "techStack": {
+    "billing": [
+     "billing"
+    ],
+    "auth": [
+     "auth"
+    ],
+    "analytics": [
+     "analytics"
+    ],
+    "crm_chat_support": [
+     "crm_chat_support"
+    ],
+    "marketing_automation": [
+     "marketing_automation"
+    ],
+    "scheduling": [
+     "scheduling"
+    ],
+    "framework": [
+     "framework"
+    ],
+    "cms": [
+     "cms"
+    ],
+    "hosting_cdn": [
+     "hosting_cdn"
+    ],
+    "ai_widget": [
+     "ai_widget"
+    ],
+    "tag_manager": [
+     "tag_manager"
+    ],
+    "ab_testing": [
+     "ab_testing"
+    ],
+    "monitoring": [
+     "monitoring"
+    ],
+    "consent": [
+     "consent"
+    ]
+   },
+   "techStackFlat": [
+    "techStackFlat"
+   ],
+   "scriptHosts": [
+    "scriptHosts"
+   ],
+   "warnings": [
+    "warnings"
+   ]
+  }
+ },
+ "/v1/pricing-intel/stack": {
+  "plan": "plan",
+  "cached": true,
+  "stack": {
+   "domain": "domain",
+   "status": "status",
+   "pricingPageUrl": "pricingPageUrl",
+   "techStack": {
+    "billing": [
+     "billing"
+    ],
+    "auth": [
+     "auth"
+    ],
+    "analytics": [
+     "analytics"
+    ],
+    "crm_chat_support": [
+     "crm_chat_support"
+    ],
+    "marketing_automation": [
+     "marketing_automation"
+    ],
+    "scheduling": [
+     "scheduling"
+    ],
+    "framework": [
+     "framework"
+    ],
+    "cms": [
+     "cms"
+    ],
+    "hosting_cdn": [
+     "hosting_cdn"
+    ],
+    "ai_widget": [
+     "ai_widget"
+    ],
+    "tag_manager": [
+     "tag_manager"
+    ],
+    "ab_testing": [
+     "ab_testing"
+    ],
+    "monitoring": [
+     "monitoring"
+    ],
+    "consent": [
+     "consent"
+    ]
+   },
+   "techStackFlat": [
+    "techStackFlat"
+   ],
+   "scriptHosts": [
+    "scriptHosts"
+   ]
+  }
+ },
+ "/v1/rdap/batch": {
+  "count": 1,
+  "okCount": 1,
+  "errorCount": 1,
+  "maxBatch": 1,
+  "fetchedAt": "fetchedAt",
+  "results": [
+   {
+    "input": "input",
+    "domain": "domain",
+    "ok": true,
+    "cached": true,
+    "data": {
+     "domain": "domain",
+     "queriedDomain": "queriedDomain",
+     "unicodeName": "unicodeName",
+     "handle": "handle",
+     "registrar": {
+      "name": "name",
+      "ianaId": "ianaId",
+      "url": "url",
+      "abuseEmail": "abuseEmail",
+      "abusePhone": "abusePhone"
+     },
+     "dates": {
+      "created": "created",
+      "expires": "expires",
+      "updated": "updated",
+      "rdapDatabaseUpdated": "rdapDatabaseUpdated",
+      "transferred": "transferred"
+     },
+     "domainAgeDays": 1,
+     "daysUntilExpiry": 1,
+     "expired": true,
+     "status": [
+      "status"
+     ],
+     "statusRaw": [
+      "statusRaw"
+     ],
+     "statusFlags": {
+      "transferLocked": true,
+      "updateLocked": true,
+      "deleteLocked": true,
+      "renewLocked": true,
+      "hold": true,
+      "pendingDelete": true,
+      "redemptionPeriod": true,
+      "autoRenewPeriod": true,
+      "registryLocked": true
+     },
+     "nameservers": {
+      "rdap": [
+       "rdap"
+      ],
+      "dns": [
+       "dns"
+      ],
+      "match": true
+     },
+     "dnssec": {
+      "signed": true,
+      "delegationSigned": true,
+      "dsRecordsInDns": 1,
+      "resolverValidated": true,
+      "dsData": [
+       {
+        "keyTag": 1,
+        "algorithm": 1,
+        "digestType": 1,
+        "digest": "digest"
+       }
+      ]
+     },
+     "soa": {
+      "primaryNs": "primaryNs",
+      "hostmaster": "hostmaster",
+      "serial": 1,
+      "refresh": 1,
+      "retry": 1,
+      "expire": 1,
+      "minimumTtl": 1
+     },
+     "dnsStatus": "dnsStatus",
+     "rdapSourceUrl": "rdapSourceUrl",
+     "notices": [
+      "notices"
+     ],
+     "fetchedAt": "fetchedAt"
+    },
+    "error": {
+     "code": "invalid_domain",
+     "message": "message"
+    }
+   }
+  ]
+ },
+ "/v1/rdap/domain": {
+  "domain": "domain",
+  "queriedDomain": "queriedDomain",
+  "unicodeName": "unicodeName",
+  "handle": "handle",
+  "registrar": {
+   "name": "name",
+   "ianaId": "ianaId",
+   "url": "url",
+   "abuseEmail": "abuseEmail",
+   "abusePhone": "abusePhone"
+  },
+  "dates": {
+   "created": "created",
+   "expires": "expires",
+   "updated": "updated",
+   "rdapDatabaseUpdated": "rdapDatabaseUpdated",
+   "transferred": "transferred"
+  },
+  "domainAgeDays": 1,
+  "daysUntilExpiry": 1,
+  "expired": true,
+  "status": [
+   "status"
+  ],
+  "statusRaw": [
+   "statusRaw"
+  ],
+  "statusFlags": {
+   "transferLocked": true,
+   "updateLocked": true,
+   "deleteLocked": true,
+   "renewLocked": true,
+   "hold": true,
+   "pendingDelete": true,
+   "redemptionPeriod": true,
+   "autoRenewPeriod": true,
+   "registryLocked": true
+  },
+  "nameservers": {
+   "rdap": [
+    "rdap"
+   ],
+   "dns": [
+    "dns"
+   ],
+   "match": true
+  },
+  "dnssec": {
+   "signed": true,
+   "delegationSigned": true,
+   "dsRecordsInDns": 1,
+   "resolverValidated": true,
+   "dsData": [
+    {
+     "keyTag": 1,
+     "algorithm": 1,
+     "digestType": 1,
+     "digest": "digest"
+    }
+   ]
+  },
+  "soa": {
+   "primaryNs": "primaryNs",
+   "hostmaster": "hostmaster",
+   "serial": 1,
+   "refresh": 1,
+   "retry": 1,
+   "expire": 1,
+   "minimumTtl": 1
+  },
+  "dnsStatus": "dnsStatus",
+  "rdapSourceUrl": "rdapSourceUrl",
+  "notices": [
+   "notices"
+  ],
+  "fetchedAt": "fetchedAt",
+  "cached": true
+ },
+ "/v1/sec/company": {
+  "plan": "plan",
+  "matchedBy": "ticker",
+  "company": {
+   "cik": "cik",
+   "cikPadded": "cikPadded",
+   "name": "name",
+   "tickers": [
+    "tickers"
+   ],
+   "exchanges": [
+    "exchanges"
+   ],
+   "sic": "sic",
+   "sicDescription": "sicDescription",
+   "entityType": "entityType",
+   "category": "category",
+   "stateOfIncorporation": "stateOfIncorporation",
+   "fiscalYearEnd": "fiscalYearEnd",
+   "fiscalYearEndLabel": "fiscalYearEndLabel",
+   "ein": "ein",
+   "website": "website",
+   "phone": "phone",
+   "businessAddress": {
+    "sample": 1
+   },
+   "formerNames": [
+    {
+     "sample": 1
+    }
+   ],
+   "edgarUrl": "edgarUrl"
+  },
+  "latestFilings": [
+   {
+    "cik": "cik",
+    "companyName": "companyName",
+    "tickers": [
+     "tickers"
+    ],
+    "form": "form",
+    "isAmendment": true,
+    "filingDate": "filingDate",
+    "reportDate": "reportDate",
+    "acceptanceDateTime": "acceptanceDateTime",
+    "accessionNumber": "accessionNumber",
+    "primaryDocument": "primaryDocument",
+    "documentUrl": "documentUrl",
+    "xmlUrl": "xmlUrl",
+    "filingIndexUrl": "filingIndexUrl",
+    "items": [
+     "items"
+    ],
+    "itemDescriptions": [
+     "itemDescriptions"
+    ]
+   }
+  ]
+ },
+ "/v1/sec/filings": {
+  "plan": "plan",
+  "company": {
+   "name": "name",
+   "cik": "cik"
+  },
+  "count": 1,
+  "filings": [
+   {
+    "cik": "cik",
+    "companyName": "companyName",
+    "tickers": [
+     "tickers"
+    ],
+    "form": "form",
+    "isAmendment": true,
+    "filingDate": "filingDate",
+    "reportDate": "reportDate",
+    "acceptanceDateTime": "acceptanceDateTime",
+    "accessionNumber": "accessionNumber",
+    "primaryDocument": "primaryDocument",
+    "documentUrl": "documentUrl",
+    "xmlUrl": "xmlUrl",
+    "filingIndexUrl": "filingIndexUrl",
+    "items": [
+     "items"
+    ],
+    "itemDescriptions": [
+     "itemDescriptions"
+    ]
+   }
+  ]
+ },
+ "/v1/sec/form-d": {
+  "plan": "plan",
+  "query": "query",
+  "window": {
+   "sample": 1
+  },
+  "totalMatches": 1,
+  "count": 1,
+  "filings": [
+   {
+    "accessionNumber": "accessionNumber",
+    "cik": "cik",
+    "form": "form",
+    "filingDate": "filingDate",
+    "issuerName": "issuerName",
+    "entityType": "entityType",
+    "jurisdictionOfIncorporation": "jurisdictionOfIncorporation",
+    "yearOfIncorporation": "yearOfIncorporation",
+    "industryGroup": "industryGroup",
+    "investmentFundType": "investmentFundType",
+    "revenueRange": "revenueRange",
+    "federalExemptions": [
+     "federalExemptions"
+    ],
+    "dateOfFirstSale": "dateOfFirstSale",
+    "securitiesTypes": [
+     "securitiesTypes"
+    ],
+    "minimumInvestment": 1.5,
+    "totalOfferingAmount": 1.5,
+    "totalOfferingIndefinite": true,
+    "totalAmountSold": 1.5,
+    "totalRemaining": 1.5,
+    "totalInvestors": 1.5,
+    "hasNonAccreditedInvestors": true,
+    "relatedPersons": [
+     {
+      "name": "name",
+      "relationships": [
+       "relationships"
+      ],
+      "clarification": "clarification",
+      "city": "city",
+      "stateOrCountry": "stateOrCountry"
+     }
+    ],
+    "issuerAddress": {
+     "sample": 1
+    },
+    "businessLocation": "businessLocation",
+    "detailsParsed": true,
+    "documentUrl": "documentUrl",
+    "xmlUrl": "xmlUrl",
+    "filingIndexUrl": "filingIndexUrl"
+   }
+  ]
+ },
+ "/v1/sec/insider": {
+  "plan": "plan",
+  "company": {
+   "name": "name",
+   "cik": "cik"
+  },
+  "count": 1,
+  "filings": [
+   {
+    "cik": "cik",
+    "companyName": "companyName",
+    "tickers": [
+     "tickers"
+    ],
+    "form": "form",
+    "isAmendment": true,
+    "filingDate": "filingDate",
+    "reportDate": "reportDate",
+    "acceptanceDateTime": "acceptanceDateTime",
+    "accessionNumber": "accessionNumber",
+    "primaryDocument": "primaryDocument",
+    "documentUrl": "documentUrl",
+    "xmlUrl": "xmlUrl",
+    "filingIndexUrl": "filingIndexUrl",
+    "items": [
+     "items"
+    ],
+    "itemDescriptions": [
+     "itemDescriptions"
+    ],
+    "detailsParsed": true,
+    "issuerTicker": "issuerTicker",
+    "reportingOwners": [
+     {
+      "cik": "cik",
+      "name": "name",
+      "isDirector": true,
+      "isOfficer": true,
+      "isTenPercentOwner": true,
+      "officerTitle": "officerTitle",
+      "relationship": [
+       "relationship"
+      ]
+     }
+    ],
+    "transactions": [
+     {
+      "table": "table",
+      "securityTitle": "securityTitle",
+      "transactionDate": "transactionDate",
+      "transactionCode": "transactionCode",
+      "transactionDescription": "transactionDescription",
+      "shares": 1.5,
+      "pricePerShare": 1.5,
+      "value": 1.5,
+      "acquiredDisposed": "acquiredDisposed",
+      "sharesOwnedAfter": 1.5,
+      "directOrIndirect": "directOrIndirect"
+     }
+    ],
+    "totals": {
+     "sample": 1
+    },
+    "hasOpenMarketPurchase": true,
+    "hasOpenMarketSale": true
+   }
+  ]
+ },
+ "/v1/seo/audit": {
+  "url": "url",
+  "finalUrl": "finalUrl",
+  "status": 1,
+  "redirects": 1,
+  "responseTimeMs": 1,
+  "score": 1,
+  "grade": "A",
+  "checks": [
+   {
+    "id": "id",
+    "label": "label",
+    "weight": 1,
+    "score": 1.5,
+    "passed": true,
+    "detail": "detail"
+   }
+  ],
+  "issues": [
+   {
+    "severity": "high",
+    "code": "code",
+    "message": "message"
+   }
+  ],
+  "title": {
+   "text": "text",
+   "length": 1
+  },
+  "metaDescription": {
+   "text": "text",
+   "length": 1
+  },
+  "headings": {
+   "h1Count": 1,
+   "h2Count": 1,
+   "h3Count": 1,
+   "h4Count": 1,
+   "h5Count": 1,
+   "h6Count": 1,
+   "h1Text": [
+    "h1Text"
+   ],
+   "multipleH1": true,
+   "missingH1": true,
+   "skippedLevels": [
+    "skippedLevels"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "text"
+    }
+   ]
+  },
+  "canonical": {
+   "url": "url",
+   "selfReferencing": true,
+   "count": 1
+  },
+  "viewport": {
+   "content": "content",
+   "mobileFriendly": true
+  },
+  "robots": {
+   "meta": "meta",
+   "xRobotsTag": "xRobotsTag",
+   "noindex": true,
+   "nofollow": true
+  },
+  "images": {
+   "total": 1,
+   "missingAlt": 1,
+   "emptyAlt": 1,
+   "withAlt": 1,
+   "altCoveragePercent": 1
+  },
+  "structuredData": {
+   "jsonLdBlocks": 1,
+   "types": [
+    "types"
+   ],
+   "invalidBlocks": 1
+  },
+  "openGraph": {
+   "present": [
+    "present"
+   ],
+   "missing": [
+    "missing"
+   ],
+   "completenessPercent": 1,
+   "tags": {
+    "sample": 1
+   }
+  },
+  "twitterCard": {
+   "card": "card",
+   "present": true
+  },
+  "lang": "lang",
+  "hreflangCount": 1,
+  "hreflang": [
+   {
+    "lang": "lang",
+    "href": "href"
+   }
+  ],
+  "wordCount": 1,
+  "links": {
+   "internal": 1,
+   "external": 1,
+   "nofollow": 1
+  },
+  "truncated": true,
+  "fetchedAt": "fetchedAt"
+ },
+ "/v1/seo/sitemap": {
+  "domain": "domain",
+  "robots": {
+   "url": "url",
+   "finalUrl": "finalUrl",
+   "status": 1,
+   "found": true,
+   "error": "error",
+   "sizeBytes": 1,
+   "sitemaps": [
+    "sitemaps"
+   ],
+   "groups": [
+    {
+     "userAgents": [
+      "userAgents"
+     ],
+     "allow": [
+      "allow"
+     ],
+     "disallow": [
+      "disallow"
+     ],
+     "crawlDelay": 1.5
+    }
+   ],
+   "disallowAllForAllAgents": true
+  },
+  "sitemapsDeclared": [
+   "sitemapsDeclared"
+  ],
+  "sitemapSource": "robots.txt",
+  "sitemapFound": true,
+  "sitemap": {
+   "url": "url",
+   "finalUrl": "finalUrl",
+   "status": 1,
+   "type": "urlset",
+   "gzip": true,
+   "urlCount": 1,
+   "urlCountIsPartial": true,
+   "childSitemaps": {
+    "total": 1,
+    "fetched": 1,
+    "skippedGzip": 1,
+    "failed": 1,
+    "sitemaps": [
+     {
+      "url": "url",
+      "lastmod": "lastmod",
+      "status": 1,
+      "type": "type",
+      "urlCount": 1,
+      "error": "error"
+     }
+    ]
+   },
+   "sampleUrls": [
+    "sampleUrls"
+   ],
+   "lastmod": {
+    "newest": "newest",
+    "oldest": "oldest",
+    "withLastmod": 1
+   },
+   "freshnessDays": 1,
+   "truncated": true
+  },
+  "attempts": [
+   {
+    "url": "url",
+    "status": 1,
+    "error": "error"
+   }
+  ],
+  "notes": [
+   "notes"
+  ],
+  "fetchedAt": "fetchedAt"
+ },
+ "/v1/store/profile": {
+  "plan": "plan",
+  "cached": true,
+  "store": {
+   "domain": "domain",
+   "finalUrl": "finalUrl",
+   "platform": "shopify",
+   "platformConfidence": "platformConfidence",
+   "status": "ok",
+   "storeName": "storeName",
+   "currency": "currency",
+   "countryHint": "countryHint",
+   "themeName": "themeName",
+   "catalogProductCount": 1,
+   "collectionsCount": 1,
+   "priceMin": 1.5,
+   "priceMedian": 1.5,
+   "priceMax": 1.5,
+   "onSaleProductShare": 1.5,
+   "techStack": [
+    "techStack"
+   ],
+   "techByCategory": {
+    "sample": 1
+   },
+   "emails": [
+    "emails"
+   ],
+   "phones": [
+    "phones"
+   ],
+   "socialLinks": {
+    "sample": 1
+   },
+   "marketingMaturityScore": 1,
+   "sampleProducts": [
+    {
+     "sample": 1
+    }
+   ]
+  }
+ },
+ "/v1/store/tech": {
+  "plan": "plan",
+  "tech": {
+   "sample": 1
+  }
+ }
+}
